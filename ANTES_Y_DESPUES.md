@@ -2,16 +2,6 @@
 
 ## iterative/main.c
 
-### ANTES (línea 13)
-```c
-#include <syslog.h> // for syslog instead print
-```
-
-### DESPUÉS (línea 13)
-```c
-#include <syslog.h>
-```
-
 ### ANTES (línea 15-18)
 ```c
 int main(int argc, char **argv) {
